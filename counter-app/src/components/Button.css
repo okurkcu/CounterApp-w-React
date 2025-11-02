@@ -1,0 +1,21 @@
+.count-btn{
+    height: 4vh;
+    width: 5vw;
+    text-align: center;
+    align-items: center;
+    color: #fff;
+    background-color: darkgrey;
+    border-radius: 10px;
+}
+
+.count-btn:hover{
+    transition: 0.3s;
+    color: darkgrey;
+    background-color: #fff;
+}
+
+.count-btn:active{
+    border-color: darkslategray;
+    color: white;
+    background-color: black;
+}

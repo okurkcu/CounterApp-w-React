@@ -1,0 +1,8 @@
+.wrapper{
+  justify-items: center;
+}
+
+.btn-container{
+  display: flex;
+  gap: 5px;
+}
