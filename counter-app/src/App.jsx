@@ -1,10 +1,17 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import Button from './components/Button'
 import Display from './components/Display'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0);
+  const numCount = () => Number(localStorage.getItem('Count')) || 0;  
+
+  const [count, setCount] = useState(numCount());
+
+  useEffect(() => {
+    localStorage.setItem('Count', count);
+    console.log('Count has been added to the local storage: ', count);
+  }, [count])
 
   return (
     <div className='wrapper'>
